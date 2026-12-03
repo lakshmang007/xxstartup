@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Agent output: the master sheet, reports, page cache and query log.
+# It holds collected business contact details, so it never goes into git.
+lead_agents/data/
+*.tmp
+
+# Lead CSVs you collected by hand (only the empty template is shared)
+lead_agents/*.csv
+!lead_agents/leads_template.csv
+
+# Secrets
+.env
+
+# Local review tool output
+.rabbit-review/runs/
+lead_agents/.rabbit-review/runs/
